@@ -9,7 +9,7 @@ You can specify data validation in easy way when defining model `Field`. By defa
 **Examples:**
 
 ```python
-from django.db import models
+from djangotips.db import models
 
 class UserModel(models.Model):
     # in addition to default max_length you can use validate_max
