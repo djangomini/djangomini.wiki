@@ -17,3 +17,5 @@ class UserModel(models.Model):
     age = models.IntegerField(validate_min=18, validate_max=75)
     city = models.CharField(validate_choice=['CA', 'PL', 'UA', 'USA'])
 ```
+
+As result this validation logic will be available in Django `ModelForm` instances.
